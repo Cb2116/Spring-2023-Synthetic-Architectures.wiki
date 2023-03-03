@@ -2,9 +2,7 @@
 
 ## Huge
 
-一对同性恋巨人在卧室中做爱。灵感来自于Diesel fw22 & ss23的秀场装置。在VR世界中，观众触摸到巨人的特殊部位时，会进入空间构造奇特的世界，which是他们当时的内心感受。灵感来源于tony oursler的眼睛。眼睛可以在任何地方，任何物体上。从不同角度，不同出发点感受同一个时空内发生的事情。
-
-当你触摸到Bottom，你会进入竹林，有巨龙穿过。当你触碰Top，你会进入岩浆，巨大心脏加速跳动。竹林的灵感来自于我最爱的电影之一“Crouching Tiger Hidden Dragon”，因为这个场景隐喻爱情。我会在之后改变他们的空间构造，例如上下颠倒，旋转，扭曲，包裹住等。
+A couple of gay giants are having sex in their bedroom. Inspired by the runway show installations of Diesel fw22 & ss23. In the VR world, when the audience touches the sex organs of the giant, they will enter a world with a strange structure, which is their inner feeling during sex. Inspired by the eyes of Tony Oursler. "Eyes" can be anywhere, on any object. Feel what happened in the same time and space from different perspectives.
 
 [Diesel fw22 Runway Show in Milan](https://drive.google.com/drive/folders/1IQEZXiRmIjPqZHPrM7ulhnKynxkHgJso?usp=share_link)
 
@@ -14,13 +12,16 @@
 
 ![316421171_515706197262768_4487227099076442654_n](https://user-images.githubusercontent.com/90379215/222275242-a4122ad8-7f9d-49b3-8308-ab34b2c7b921.jpg)
 
+When you touch the Bottom, you will enter the bamboo forest, and a dragon will pass through it. When you touch the Top, you will enter the lava, and the giant heart will beat faster and faster. The Bamboo Forest was inspired by one of my favorite movies "Crouching Tiger Hidden Dragon" because the scene is a metaphor for love. I will change their spatial configuration later, such as upside down, rotating, twisting, wrapping, etc.
+
 `Crouching Tiger Hidden Dragon` [Bamboo Scene](https://www.youtube.com/watch?v=KXIJv1NoXmo)
 
 ![source](https://user-images.githubusercontent.com/90379215/222275439-4b80b030-3113-44e6-b2e3-9fcab47d4108.gif)
 ![crouchingtiger054](https://user-images.githubusercontent.com/90379215/222275463-c7549a59-7e6c-46a8-8773-0271e50e98a3.jpeg)
 ![SynthArchTemplate - Unreal Editor 2_23_2023 9_21_24 PM](https://user-images.githubusercontent.com/90379215/222604478-0cb128f5-293d-424d-92a3-99aae63bc9c9.png)
+![MTVideo3](https://user-images.githubusercontent.com/90379215/222629051-564fb3ad-7966-4510-a5e7-beca67ff465c.GIF)
+
+`Lava in Heart`
 
 ![MTVideo](https://user-images.githubusercontent.com/90379215/222626417-2d348f28-8cf2-4913-9070-297608dce6b0.GIF)
 ![](https://github.com/Cb2116/Spring-2023-Synthetic-Architectures/blob/main/images/MTVideo2.GIF)
-
-
