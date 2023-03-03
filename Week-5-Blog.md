@@ -2,7 +2,7 @@
 
 ## Hung
 
-The Erotic Arts. A couple of gay giants are having sex in their bedroom. Inspired by the runway show installations of Diesel fw22 & ss23. In the VR world, when the audience touches the sex organs of the giant, they will enter a world with a strange structure, which is their inner feeling during sex. Inspired by the eyes of Tony Oursler. "Eyes" can be anywhere, on any object. Feel what happened in the same time and space from different perspectives.
+An Erotic Art. A couple of gay giants are having sex in their bedroom. Inspired by the runway show installations of Diesel fw22 & ss23. In the VR world, when the audience touches the sex organs of the giant, they will enter a world with a strange structure, which is their inner feeling during sex. Inspired by the eyes of Tony Oursler. "Eyes" can be anywhere, on any object. Feel what happened in the same time and space from different perspectives.
 
 [Diesel fw22 Runway Show in Milan](https://drive.google.com/drive/folders/1IQEZXiRmIjPqZHPrM7ulhnKynxkHgJso?usp=share_link)
 
