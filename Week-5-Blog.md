@@ -2,7 +2,7 @@
 
 ## Hung
 
-An Erotic Art. A couple of gay giants are having sex in their bedroom. Inspired by the runway show installations of Diesel fw22 & ss23. In the VR world, when the audience touches the sex organs of the giant, they will enter a world with a strange structure, which is their inner feeling during sex. Inspired by the eyes of Tony Oursler. "Eyes" can be anywhere, on any object. Feel what happened in the same time and space from different perspectives.
+An Erotic Art. A couple of gay giants are having sex in their bedroom. Inspired by the runway show installations of Diesel fw22 & ss23.
 
 [Diesel fw22 Runway Show in Milan](https://drive.google.com/drive/folders/1IQEZXiRmIjPqZHPrM7ulhnKynxkHgJso?usp=share_link)
 
@@ -11,6 +11,10 @@ An Erotic Art. A couple of gay giants are having sex in their bedroom. Inspired 
 [Diesel SS23 Runway Show in Milan](https://drive.google.com/drive/folders/1O-z4V_L99AQgWHHPXrAAk-UcfNQ0GCPA?usp=share_link)
 
 ![316421171_515706197262768_4487227099076442654_n](https://user-images.githubusercontent.com/90379215/222275242-a4122ad8-7f9d-49b3-8308-ab34b2c7b921.jpg)
+
+In the VR world, when the audience touches the sex organs of the giant, they will enter a world with a strange structure, which is their inner feeling during sex. Inspired by the eyes of Tony Oursler. "Eyes" can be anywhere, on any object. Feeling what happened in the same time and space from different perspectives.
+
+![图像2023-3-3 15 37](https://user-images.githubusercontent.com/90379215/222824478-0e6d9268-a366-42e1-8dc1-ff7857062386.JPG)
 
 When you touch the Bottom, you will enter the bamboo forest, and a dragon will pass through it. When you touch the Top, you will enter the lava, and the giant heart will beat faster and faster. The Bamboo Forest was inspired by one of my favorite movies "Crouching Tiger Hidden Dragon" because the scene is a metaphor for love. I will change their spatial configuration later, such as upside down, rotating, twisting, wrapping, etc.
 
