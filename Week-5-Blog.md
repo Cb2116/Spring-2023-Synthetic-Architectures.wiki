@@ -30,6 +30,6 @@ When you touch the Bottom, you will enter the bamboo forest, and a dragon will p
 ![MTVideo](https://user-images.githubusercontent.com/90379215/222626417-2d348f28-8cf2-4913-9070-297608dce6b0.GIF)
 ![](https://github.com/Cb2116/Spring-2023-Synthetic-Architectures/blob/main/images/MTVideo2.GIF)
 
-Giants
+`Giants`
 
 ![BD55AC06-6D14-4E16-AC19-DCCDF63CD2BF](https://user-images.githubusercontent.com/90379215/222827194-b6701a67-80c9-4613-b2a0-429876eb44dc.jpg)
