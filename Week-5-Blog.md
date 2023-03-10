@@ -32,4 +32,4 @@ When you touch the Bottom, you will enter the bamboo forest, and a dragon will p
 
 `Giants`
 
-![BD55AC06-6D14-4E16-AC19-DCCDF63CD2BF](https://user-images.githubusercontent.com/90379215/222827194-b6701a67-80c9-4613-b2a0-429876eb44dc.jpg)
+![IMG_4397](https://user-images.githubusercontent.com/90379215/224423141-ce4796c4-b3d8-4d48-8929-6b97193a3d04.JPG)
